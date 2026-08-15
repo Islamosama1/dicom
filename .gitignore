@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+backend/storage/*
+!backend/storage/0002.DCM
+!backend/storage/.gitkeep
+frontend/build/
+*.log
+
